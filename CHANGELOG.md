@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [2.1.30] - 2026-12-19
+
 ### Security
 
 - **`postgres:17.12` was rebuilt upstream**; the pin moved from `sha256:2c8b5bd9fc09…` to `sha256:1b1eb5b6a581…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -434,7 +438,8 @@ in [keycloak-traefik-letsencrypt-docker-compose](https://github.com/heyvaldemar/
   dump.
 - `.env.example` with generation commands; `.gitignore` for `.env`.
 
-[Unreleased]: https://github.com/heyvaldemar/wikijs-traefik-letsencrypt-docker-compose/compare/v2.1.29...HEAD
+[Unreleased]: https://github.com/heyvaldemar/wikijs-traefik-letsencrypt-docker-compose/compare/v2.1.30...HEAD
+[2.1.30]: https://github.com/heyvaldemar/wikijs-traefik-letsencrypt-docker-compose/compare/v2.1.29...v2.1.30
 [2.1.29]: https://github.com/heyvaldemar/wikijs-traefik-letsencrypt-docker-compose/compare/v2.1.28...v2.1.29
 [2.1.28]: https://github.com/heyvaldemar/wikijs-traefik-letsencrypt-docker-compose/compare/v2.1.27...v2.1.28
 [2.1.27]: https://github.com/heyvaldemar/wikijs-traefik-letsencrypt-docker-compose/compare/v2.1.26...v2.1.27
