@@ -7,7 +7,7 @@
 # the pins from these lines — this block is the single source of truth.
 x-images:
   traefik: &traefik-image ${TRAEFIK_IMAGE_TAG:-traefik:${TRAEFIK_IMAGE_VERSION:-3.8@sha256:1701c98c915dcfb1e7b38d2aac9b0ac9e0383c7f6fbc5a41bea5a8b5bef183ec}}
-  wikijs: &wikijs-image ${WIKIJS_IMAGE_TAG:-requarks/wiki:${WIKIJS_IMAGE_VERSION:-2.5.317@sha256:e4708eed80c014449c0c8426c8d466c7a52a62131555bb44372fa48378b448b8}}
+  wikijs: &wikijs-image ${WIKIJS_IMAGE_TAG:-requarks/wiki:${WIKIJS_IMAGE_VERSION:-2.5.318@sha256:46ac4884805b0ebb2101659024890f9a280a9d65bc35767585f859698a5f01ad}}
   postgres: &postgres-image ${WIKIJS_POSTGRES_IMAGE_TAG:-postgres:${WIKIJS_POSTGRES_IMAGE_VERSION:-17.12@sha256:1b1eb5b6a5814539681da4115da7c68dba070af277f94e0a771b05d3b2ff4b3a}}
 
 networks:
